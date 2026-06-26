@@ -1,0 +1,5 @@
+練習メモ
+========
+- git add でステージング
+- git commit でコミット
+- git push でGitHubに反映
